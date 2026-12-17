@@ -10,6 +10,7 @@ const App = () => {
     let len = reviewes.length-1;
     const randomId = () => {
         let rand = Math.floor(Math.random()*len)
+        console.log(rand);
         setCurrIdx(rand);
     }
     return(
